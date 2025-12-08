@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Deronv_trpo7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4f597b4146f79cefe04b02f71e7fb13c066bdb8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Deronv_trpo7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Deronv_trpo7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -19,3 +19,4 @@ C:\Dernov\Deronv_trpo7\Deronv_trpo7\obj\Debug\net8.0-windows\refint\Deronv_trpo7
 C:\Dernov\Deronv_trpo7\Deronv_trpo7\obj\Debug\net8.0-windows\Deronv_trpo7.pdb
 C:\Dernov\Deronv_trpo7\Deronv_trpo7\obj\Debug\net8.0-windows\Deronv_trpo7.genruntimeconfig.cache
 C:\Dernov\Deronv_trpo7\Deronv_trpo7\obj\Debug\net8.0-windows\ref\Deronv_trpo7.dll
+C:\Dernov\Deronv_trpo7\Deronv_trpo7\obj\Debug\net8.0-windows\Deronv_trpo7.sourcelink.json

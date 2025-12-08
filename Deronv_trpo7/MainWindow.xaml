@@ -18,17 +18,17 @@
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="500"/>
-            <ColumnDefinition Width="500"/>
             <ColumnDefinition Width="600"/>
+            <ColumnDefinition Width="700"/>
             <ColumnDefinition/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions >
-            <RowDefinition Height="400"/>
+            <RowDefinition Height="350"/>
+            <RowDefinition Height="*"/>
             <RowDefinition Height="300"/>
-            <RowDefinition Height="200"/>
         </Grid.RowDefinitions>
         <StackPanel Grid.Column="0" >
-            <Label HorizontalAlignment="Center" FontSize="24">Форма регистрации</Label>
+            <Label HorizontalAlignment="Center" FontSize="22">Форма регистрации</Label>
             <StackPanel Orientation="Horizontal">
                 <Label FontSize="22" Width="210" HorizontalAlignment="Left"  >Имя</Label>
                 <TextBox Width="280" Margin="3" ></TextBox>
@@ -76,10 +76,91 @@
         </StackPanel>
 
         <StackPanel Grid.Column="0" Grid.Row="2" Orientation="Vertical">
+            <Label HorizontalAlignment="Center" FontSize="22">Данные о текущем пользователе</Label>
+            <ListBox Width="400" Height="250"  ></ListBox>
             
+        </StackPanel>
+        <StackPanel Grid.Column="1" Grid.Row="0" Orientation="Vertical">
+            <Label HorizontalAlignment="Center" FontSize="22">Поиск по идентификатору</Label>
+            <StackPanel HorizontalAlignment="Center" Orientation="Horizontal">
+                <TextBox Width="300"></TextBox>
+                <Button Width="100">Поиск</Button>
+            </StackPanel>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="1" >
+
+            <Label FontSize="20" HorizontalAlignment="Center">Прием пациента:</Label>
+            <ListBox Height="200" Width="500" Margin="6"></ListBox>
             
         </StackPanel>
 
+        <StackPanel Grid.Row="0" Grid.Column="2" Orientation="Vertical" HorizontalAlignment="Center">
+            
+            <Label FontSize="24" HorizontalAlignment="Center">Добавление пациента</Label>
+            <StackPanel Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Имя</Label>
+            <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Фамилия</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Отчество</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Дата рождения</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <Button Margin="20" Width="200" FontSize="16" Height="30">Добавить</Button>
+
+        </StackPanel>
+        <StackPanel Grid.Row="1" Grid.Column="2" Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Bottom">
+
+            <Label FontSize="24" HorizontalAlignment="Center">Изменения информации пациента</Label>
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Имя</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Фамилия</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Отчество</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Дата рождения</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+           
+
+        </StackPanel>
+        <StackPanel Grid.Row="2" Grid.Column="2" Orientation="Vertical" HorizontalAlignment="Center">
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Даигноз</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Последний прием</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+            <StackPanel Margin="10" Orientation="Horizontal">
+                <Label FontSize="22" Width="200">Рекомендации</Label>
+                <TextBox Margin="5" Width="200"></TextBox>
+            </StackPanel>
+
+            <Button Margin="20" Width="200" FontSize="16" Height="30">Изменить</Button>
+
+
+
+        </StackPanel>
+
+
 
     </Grid>
+    
 </Window>

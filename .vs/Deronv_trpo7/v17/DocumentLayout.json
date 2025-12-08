@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|solutionrelative:deronv_trpo7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|c:\\dernov\\deronv_trpo7\\deronv_trpo7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|solutionrelative:deronv_trpo7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|c:\\dernov\\deronv_trpo7\\deronv_trpo7\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|solutionrelative:deronv_trpo7\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|c:\\dernov\\deronv_trpo7\\deronv_trpo7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A33DAEF3-080E-4B3E-B8E2-CCE427103396}|Deronv_trpo7\\Deronv_trpo7.csproj|solutionrelative:deronv_trpo7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,13 +26,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Dernov\\Deronv_trpo7\\Deronv_trpo7\\User.cs",
               "RelativeDocumentMoniker": "Deronv_trpo7\\User.cs",
               "ToolTip": "C:\\Dernov\\Deronv_trpo7\\Deronv_trpo7\\User.cs",
               "RelativeToolTip": "Deronv_trpo7\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T09:57:46.103Z",
               "EditorCaption": ""
@@ -51,7 +51,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Dernov\\Deronv_trpo7\\Deronv_trpo7\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Deronv_trpo7\\MainWindow.xaml.cs",
